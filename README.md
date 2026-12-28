@@ -37,4 +37,4 @@ Business questions from marketing, finance, operations and management.
 2. **ShopEasy:** set up `shopeasy_db` first, then run the queries.
 
 ## 📬 Connect
-· [Email](mailto:abisinan.cp@gmail.com)
+· [Email](mailto:abisinan.cp@gmail.com)  · [LinkedIn](https://www.linkedin.com/in/abisinan-cp)
